@@ -8,7 +8,7 @@
 ### 줍줍일지 / 구글 플레이 내부 테스트 중
 집중하는 동안 도토리 캐릭터가 숲으로 모험을 떠났다가 무언가를 주워 오는 안드로이드 습관 트래커입니다.
 
-`HTML` `CSS` `JavaScript` `Android WebView` · [웹 데모](https://github.com/Hemo0223/jubjub_project)
+`HTML` `CSS` `JavaScript` `Android WebView` · [웹 데모](https://hemo0223.github.io/jubjub_project/)
 
 ### 카샤 / 개발 중
 로컬 LLM으로 움직이며 리치마작을 두는 AI 캐릭터입니다. 콜라와 마작을 좋아합니다.
